@@ -1,0 +1,21 @@
+
+@'
+node_modules/
+.DS_Store
+Thumbs.db
+*.bak
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+
+# Temporary files
+data/*.tmp.json
+'@ | Set-Content -Encoding utf8 .gitignore
+
+git add .gitignore
